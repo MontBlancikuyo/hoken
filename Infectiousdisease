@@ -4,14 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>学校感染症 出席停止期間計算（高校生向け）</title>
+    <meta name="description" content="学校保健安全法施行規則に基づく高校生向けの出席停止期間・登校可能日計算シミュレーターです。インフルエンザや新型コロナなどの登校目安を簡単に確認できます。">
+    <!-- OGP（SNSやLINEでURLを共有した際の表示設定） -->
+    <meta property="og:title" content="学校感染症 出席停止期間計算（高校生向け）">
+    <meta property="og:description" content="診断された感染症と発症日などを入力するだけで、出席停止期間と最短の登校可能日を自動計算します。">
+    <meta property="og:type" content="website">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts (Noto Sans JP & Inter) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Lucide Icons（バージョン固定で安定動作） -->
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
     <script>
         tailwind.config = {
             theme: {
@@ -96,7 +101,7 @@
             <div class="text-sm text-slate-700 leading-relaxed">
                 <p class="font-semibold text-slate-800 mb-1">高校生（高等学校）の出席停止基準に対応しています</p>
                 <p class="text-xs sm:text-sm text-slate-600">
-                    感染症の種類と発症日などを入力すると、法律で定められた<strong>出席停止期間の終了日</strong>と<strong>最短の登校可能日</strong>を自動計算します。学校への連絡用メッセージもワンタップで作成できます。
+                    診断された感染症の種類と発症日などを入力すると、法律で定められた<strong>出席停止期間の終了日</strong>と<strong>最短の登校可能日</strong>を自動計算し、日数の経過を分かりやすく表示します。
                 </p>
             </div>
         </div>
