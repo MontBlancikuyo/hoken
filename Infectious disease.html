@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>学校感染症 出席停止期間計算（高校生向け）</title>
-    <meta name="description" content="学校保健安全法施行規則に基づく高校生向けの出席停止期間・登校可能日計算シミュレーターです。インフルエンザや新型コロナなどの登校目安を簡単に確認できます。">
+    <title>学校感染症 出席停止期間計算</title>
+    <meta name="description" content="学校保健安全法施行規則に基づく出席停止期間・登校可能日計算シミュレーターです。インフルエンザや新型コロナなどの登校目安を簡単に確認できます。">
     <!-- OGP（SNSやLINEでURLを共有した際の表示設定） -->
-    <meta property="og:title" content="学校感染症 出席停止期間計算（高校生向け）">
+    <meta property="og:title" content="学校感染症 出席停止期間計算">
     <meta property="og:description" content="診断された感染症と発症日などを入力するだけで、出席停止期間と最短の登校可能日を自動計算します。">
     <meta property="og:type" content="website">
     <!-- Tailwind CSS -->
@@ -78,14 +78,14 @@
                     <div class="flex items-center gap-2">
                         <h1 class="text-lg sm:text-xl font-bold text-slate-800 tracking-tight">学校感染症 出席停止期間計算</h1>
                         <span class="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-medical-100 text-medical-800">
-                            高校生向け
+                            
                         </span>
                     </div>
                     <p class="text-xs text-slate-500 mt-0.5">学校保健安全法施行規則に基づく登校可能日シミュレーター</p>
                 </div>
             </div>
             <span class="sm:hidden inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-medical-100 text-medical-800">
-                高校生用
+                
             </span>
         </div>
     </header>
@@ -99,7 +99,7 @@
                 <i data-lucide="info" class="w-5 h-5"></i>
             </div>
             <div class="text-sm text-slate-700 leading-relaxed">
-                <p class="font-semibold text-slate-800 mb-1">高校生（高等学校）の出席停止基準に対応しています</p>
+                <p class="font-semibold text-slate-800 mb-1">出席停止基準に対応しています</p>
                 <p class="text-xs sm:text-sm text-slate-600">
                     診断された感染症の種類と発症日などを入力すると、法律で定められた<strong>出席停止期間の終了日</strong>と<strong>最短の登校可能日</strong>を自動計算し、日数の経過を分かりやすく表示します。
                 </p>
@@ -173,7 +173,7 @@
             </p>
         </div>
 
-        <!-- 高校生・保護者向け重要ガイド -->
+        <!-- 生徒・保護者向け重要ガイド -->
         <section class="bg-amber-50/80 border border-amber-200/90 rounded-2xl p-5 sm:p-6 space-y-3">
             <div class="flex items-center gap-2 text-amber-800 font-bold text-base">
                 <i data-lucide="alert-triangle" class="w-5 h-5 text-amber-600 shrink-0"></i>
@@ -184,7 +184,7 @@
                     <strong>出席停止は「欠席」扱いになりません：</strong>学校保健安全法に基づく出席停止期間は、指導要録上の欠席日数には含まれません（忌引などと同じ扱いになります）。
                 </li>
                 <li>
-                    <strong>「治癒証明書」「療養解除届」等の提出について：</strong>登校を再開する際、医師が記入する「登校許可証（治癒証明書）」や、保護者・本人が記入する「療養報告書（インフルエンザ・新型コロナ等）」の提出を求める高校が多くあります。<strong>必ず通っている高校の保健室や担任の先生に必要書類を確認してください。</strong>
+                    <strong>「治癒証明書」「療養解除届」等の提出について：</strong>登校を再開する際、医師が記入する「登校許可証（治癒証明書）」や、保護者・本人が記入する「療養報告書（インフルエンザ・新型コロナ等）」の提出を求める学校が多くあります。<strong>必ず通っている学校の保健室や担任の先生に必要書類を確認してください。</strong>
                 </li>
                 <li>
                     <strong>体調が回復していない場合：</strong>計算上の最短登校可能日を過ぎていても、発熱や強い咳、倦怠感などが続いている場合は無理をせず、医師の指示に従って休養してください。
@@ -198,14 +198,14 @@
     <footer class="bg-white border-t border-slate-200 mt-10 py-6">
         <div class="max-w-4xl mx-auto px-4 text-center">
             <p class="text-xs text-slate-500">
-                本ツールの計算結果は「学校保健安全法施行規則（第19条）」の基準に基づいています。最終的な登校の可否は、必ず在籍する高等学校および医師の指示をご確認ください。
+                本ツールの計算結果は「学校保健安全法施行規則（第19条）」の基準に基づいています。最終的な登校の可否は、必ず在籍する学校および医師の指示をご確認ください。
             </p>
         </div>
     </footer>
 
     <script>
         // ==========================================
-        // 1. 学校感染症マスターデータ（高校生基準）
+        // 1. 学校感染症マスターデータ
         // ==========================================
         const DISEASES = [
             {
@@ -218,7 +218,7 @@
                 onsetLabel: '発症日（発熱などの症状が出始めた日）',
                 recoveryLabel: '解熱した日（平熱に下がった日）',
                 recoveryShort: '解熱',
-                ruleTitle: '高校生基準：発症後5日 かつ 解熱後2日経過',
+                ruleTitle: '基準：発症後5日 かつ 解熱後2日経過',
                 ruleDesc: '「発症した後5日を経過し、かつ、解熱した後2日を経過するまで」出席停止となります（※幼児の解熱後3日とは異なります）。',
                 ruleNote: '両方の条件を満たす必要があるため、どちらか遅い方の日付までが出席停止期間となります。'
             },
@@ -600,7 +600,7 @@
                             <div class="bg-medical-600 text-white px-5 py-3 flex items-center justify-between">
                                 <div class="flex items-center gap-2 font-bold text-sm sm:text-base">
                                     <i data-lucide="check-circle-2" class="w-5 h-5"></i>
-                                    <span>計算結果（${disease.shortName}・高校生基準）</span>
+                                    <span>計算結果（${disease.shortName}・基準）</span>
                                 </div>
                                 <span class="text-xs bg-medical-700 px-2.5 py-0.5 rounded-full">確定シミュレーション</span>
                             </div>
